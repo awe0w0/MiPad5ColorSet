@@ -1,0 +1,16 @@
+build/
+dev/
+platform-tools-latest-windows/
+
+*.apk
+*.ap_
+*.class
+*.dex
+*.jar
+*.keystore
+*.log
+*.tmp
+*.zip
+
+Thumbs.db
+.DS_Store
